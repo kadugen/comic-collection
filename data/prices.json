@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27T08:21:30+00:00",
- "total": 3239.75,
+ "updated": "2026-11-27T21:11:59+00:00",
+ "total": 3263.75,
  "comics": [
   {
    "name": "Adventures of Superman [Collector's]",
@@ -1546,7 +1546,7 @@
    "name": "Simpsons Comics",
    "issue": "1",
    "publisher": "Bongo",
-   "value": 50.0,
+   "value": 65.0,
    "source": "ComicBookRealm",
    "comic_id": "91429",
    "series": "Simpsons Comics",
@@ -1574,7 +1574,7 @@
    "name": "Sin City",
    "issue": "1",
    "publisher": "Dark Horse",
-   "value": 6.0,
+   "value": 15.0,
    "source": "ComicBookRealm",
    "comic_id": "89197",
    "series": "Frank Miller's Sin City: A Dame to Kill For",
